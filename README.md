@@ -238,6 +238,7 @@ Following are various storage techniques which HTML5 storage provides. Each tech
     - [Storing Data on The Client with LocalStorage](http://blog.teamtreehouse.com/storing-data-on-the-client-with-localstorage)
     - [Storing data in the browser with the HTML5 localStorage API](https://toddmotto.com/storing-data-in-the-browser-with-the-html5-local-storage-api/)
     - [Basket.js: A JavaScript loader with localStorage-based script caching](http://badassjs.com/post/40850339601/basketjs-a-javascript-loader-with)
+    - [localStorage vs sessionStorage](https://html5advent.com/guides/localstorage-vs-sessionstorage) - Differences in lifetime, scope per tab and origin, quotas and when to use each.
 - Libraries
     - [angular-local-storage](https://github.com/grevory/angular-local-storage) - An AngularJS module that gives access to the browsers local storage with cookie fallback.
     - [react-native-localstorage](https://github.com/sunnylqm/react-native-storage) - Local storage wrapper for both react-native and browser.
